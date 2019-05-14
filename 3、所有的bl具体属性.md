@@ -1,5 +1,6 @@
 ### shape类
-支持shape的所有属性。
+支持shape的所有属性。  
+
 | 名称 | 类型 |
 |---|---|
 |bl_shape|rectangle、oval、line、ring(暂时不支持)|
