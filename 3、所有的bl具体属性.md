@@ -1,4 +1,14 @@
-### shape类
+## 属性菜单
+### [shape类](#jump1)
+### [selector类](#jump2)
+### [textColor的selector状态](#jump3)
+### [buttonDrawable状态](#jump4)
+### [动画属性](#jump5)
+### [其他属性(sdk21及以上的手机才支持)](#jump6)
+### [bl_multi_*属性特别说明](#jump7)
+
+## 具体属性内容
+### <h2 id="jump1">shape类</h2>
 支持shape的所有属性。  
 
 | 名称 | 类型 |
@@ -27,7 +37,7 @@
 |bl_stroke_dashGap|dimension|
 |bl_position|left、right、top、bottom|
 
-### selector类
+### <h2 id="jump2">selector类</h2>
 支持selector的所有属性：
 
 | 名称 | 类型 |
@@ -55,7 +65,7 @@
 |bl_multi_selector5| String|
 |bl_multi_selector6| String|
 
-### textColor的selector状态
+### <h2 id="jump3">textColor的selector状态</h2>
 类似于background的selector，可以直接设置文字各个点击状态的颜色。  
 
 | 名称 | 类型 |
@@ -86,7 +96,7 @@
 |bl_multi_text_selector6| String|
 
 
-### buttonDrawable状态
+### <h2 id="jump4">buttonDrawable状态</h2>
 checkbox、radiobutton的属性，有时不是设置在background中，而是需要设置buttonDrawble，具体如下。  
 
 | 名称 | 类型 |
@@ -94,7 +104,7 @@ checkbox、radiobutton的属性，有时不是设置在background中，而是需
 |bl_checked_button_drawable|color、reference|
 |bl_unChecked_button_drawable|color、reference|
 
-### 动画属性
+### <h2 id="jump5">动画属性</h2>
 | 名称 | 类型 |
 |---|---|
 |bl_oneshot|是否只显示一次|
@@ -121,7 +131,7 @@ checkbox、radiobutton的属性，有时不是设置在background中，而是需
 |bl_frame_drawable_item13|第13帧动画|
 |bl_frame_drawable_item14|第14帧动画|
 
-### 其他属性(sdk21及以上的手机才支持)
+### <h2 id="jump6">其他属性(sdk21及以上的手机才支持)</h2>
 | 名称 | 类型 |备注|
 |---|---|---|
 |bl_ripple_enable|boolean|是否开启点击的水波纹效果|
@@ -151,7 +161,7 @@ checkbox、radiobutton的属性，有时不是设置在background中，而是需
 |bl_unPressed_solid_color| color| |
 |bl_unFocused_solid_color| color| |
 
-### bl_multi_*属性特别说明
+### <h2 id="jump7">bl_multi_*属性特别说明</h2>
 通常我们一个属性代表一个状态，但是selector使用的时候会出现一个item内有多个状态，同时设置一个属性，这就引入了bl_multi的属性。  
 bl_multi内容规则为以",
 "为分隔符，最后一项为资源id的名字，可选状态为:  
