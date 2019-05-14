@@ -56,7 +56,8 @@
 |bl_multi_selector6| String|
 
 ### textColor的selector状态
-类似于background的selector，可以直接设置文字各个点击状态的颜色。
+类似于background的selector，可以直接设置文字各个点击状态的颜色。  
+
 | 名称 | 类型 |
 |---|---|
 |bl_checkable_textColor|color|
@@ -86,7 +87,8 @@
 
 
 ### buttonDrawable状态
-checkbox、radiobutton的属性，有时不是设置在background中，而是需要设置buttonDrawble，具体如下。
+checkbox、radiobutton的属性，有时不是设置在background中，而是需要设置buttonDrawble，具体如下。  
+
 | 名称 | 类型 |
 |---|---|
 |bl_checked_button_drawable|color、reference|
