@@ -35,7 +35,7 @@
 |bl_stroke_color|color|
 |bl_stroke_dashWidth|dimension|
 |bl_stroke_dashGap|dimension|
-|bl_position|left、right、top、bottom|
+|bl_position|left、right、top、bottom 设置view的各个位置的drawable|
 
 ### <h2 id="jump2">selector类</h2>
 支持selector的所有属性：
