@@ -133,12 +133,12 @@ checkbox、radiobutton的属性，有时不是设置在background中，而是需
 |bl_frame_drawable_item13|第13帧动画|
 |bl_frame_drawable_item14|第14帧动画|
 
-### <h2 id="jump6">其他属性(sdk21及以上的手机才支持)</h2>
+### <h2 id="jump6">其他属性(除bl_ripple_enable，bl_ripple_color外，其他属性从1.6.1开始支持sdk21以下版本)</h2>
 | 名称 | 类型 |备注|
 |---|---|---|
-|bl_ripple_enable|boolean|是否开启点击的水波纹效果|
-|bl_ripple_color|color|水波纹颜色（如果开启，一定要有这个属性能生效）|
-|bl_checkable_stroke_color| color| 边框状态的属性，如果在sdk21以下，会没有效果，默认固定边框色取stroke_color的值|
+|bl_ripple_enable|boolean|是否开启点击的水波纹效果，只支持sdk21以上版本|
+|bl_ripple_color|color|水波纹颜色（如果开启，一定要有这个属性能生效，只支持sdk21以上版本）|
+|bl_checkable_stroke_color| color| 边框状态的属性，如果在版本1.6.1之前，sdk21以下，会没有效果，默认固定边框色取stroke_color的值，1.6.1开始，可以生效|
 |bl_checked_stroke_color| color| |
 |bl_enabled_stroke_color| color| |
 |bl_selected_stroke_color| color| |
@@ -150,7 +150,7 @@ checkbox、radiobutton的属性，有时不是设置在background中，而是需
 |bl_unSelected_stroke_color| color| |
 |bl_unPressed_stroke_color| color| |
 |bl_unFocused_stroke_color| color| |
-|bl_checkable_solid_color| color| 填充颜色的属性，如果在sdk21以下，会没有效果，默认固定边框色取solid_color的值|
+|bl_checkable_solid_color| color| 填充颜色的属性，如果在版本1.6.1之前，sdk21以下，会没有效果，默认固定边框色取stroke_color的值，1.6.1开始，可以生效|
 |bl_checked_solid_color| color| |
 |bl_enabled_solid_color| color| |
 |bl_selected_solid_color| color| |
