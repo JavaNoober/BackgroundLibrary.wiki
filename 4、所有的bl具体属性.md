@@ -20,6 +20,10 @@
 |bl_corners_bottomRightRadius|dimension|
 |bl_corners_topLeftRadius|dimension|
 |bl_corners_topRightRadius|dimension|
+|bl_corners_leftRadius|dimension|
+|bl_corners_topRadius|dimension|
+|bl_corners_rightRadius|dimension|
+|bl_corners_bottomRadius|dimension|
 |bl_gradient_angle|integer|
 |bl_gradient_centerX|float|
 |bl_gradient_centerY|float|
