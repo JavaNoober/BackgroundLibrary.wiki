@@ -14,6 +14,7 @@
 | 名称 | 类型 |
 |---|---|
 |bl_shape|rectangle、oval、line、ring(暂时不支持)|
+|bl_shape_alpha|drawable透明度，取值范围0-1|
 |bl_solid_color|color|
 |bl_corners_radius|dimension|
 |bl_corners_bottomLeftRadius|dimension|
