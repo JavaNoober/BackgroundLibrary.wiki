@@ -6,6 +6,7 @@
 ### [动画属性](#jump5)
 ### [其他属性(sdk21及以上的手机才支持)](#jump6)
 ### [bl_multi_*属性特别说明](#jump7)
+### [textView颜色渐变](#jump8)
 
 ## 具体属性内容
 ### <h2 id="jump1">shape类</h2>
@@ -324,3 +325,12 @@ bl_multi写法：
             app:bl_multi_text_selector1="state_pressed,state_enabled,#EE0000"
             app:bl_multi_text_selector2="-state_pressed,-state_enabled,#DDA0DD"
             app:bl_multi_text_selector3="-state_pressed,state_enabled,#DDA0DD"/>
+
+
+### <h2 id="jump8">文字颜色渐变</h2>
+
+| 名称 | 类型 |备注|
+|---|---|---|
+|bl_text_gradient_startColor|int||
+|bl_text_gradient_endColor|int||
+|bl_text_gradient_orientation|int|vertical、horizontal|
